@@ -13,6 +13,10 @@ import { LocateFixed } from "lucide-react";
 import Image from "next/image";
 import { getMapStyleUrl, isValidMapView, type MapView } from "@/lib/map-utils";
 
+// The production bundle breaks MapLibre's default worker URL, so point it at
+// the worker script that scripts/copy-maplibre-worker.ts puts in public/.
+maplibregl.setWorkerUrl(`/maplibre-gl-worker.mjs?v=${maplibregl.getVersion()}`);
+
 const INSTAGRAM_ICON = `<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#FF0069"><path d="${siInstagram.path}"/></svg>`;
 const LAST_VIEW_STORAGE_KEY = "geo-invaders:last-view";
 
@@ -122,16 +126,11 @@ export default function Home() {
 
     useEffect(() => {
         if ("serviceWorker" in navigator) {
-            navigator.serviceWorker
-                .register("/sw.js")
-                .catch((err) => {
-                    if (process.env.NODE_ENV !== "production") {
-                        console.error(
-                            "Service Worker registration failed:",
-                            err,
-                        );
-                    }
-                });
+            navigator.serviceWorker.register("/sw.js").catch((err) => {
+                if (process.env.NODE_ENV !== "production") {
+                    console.error("Service Worker registration failed:", err);
+                }
+            });
         }
     }, []);
 

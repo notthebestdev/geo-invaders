@@ -150,3 +150,6 @@ next-env.d.ts
 
 # Auto-generated version file
 src/lib/version.ts
+
+# Copied from node_modules by scripts/copy-maplibre-worker.ts
+public/maplibre-gl-worker.mjs
