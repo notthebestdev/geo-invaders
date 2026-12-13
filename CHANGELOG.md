@@ -1,5 +1,14 @@
 # geo-invaders
 
+## 0.5.4
+
+### Patch Changes
+
+- [`8b8b4a2`](https://github.com/notthebestdev/geo-invaders/commit/8b8b4a2100b6b734e0ea5722e742537cba0edbdc) Thanks [@notthebestdev](https://github.com/notthebestdev)! - Load the MapLibre worker from a public path so the map renders in production
+  builds, where MapLibre's default worker URL is invalid.
+
+- [`13833db`](https://github.com/notthebestdev/geo-invaders/commit/13833dbbbb1e02be44d9060fa6565b1b37c784a1) Thanks [@notthebestdev](https://github.com/notthebestdev)! - docs: remove status badge
+
 ## 0.5.3
 
 ### Patch Changes
