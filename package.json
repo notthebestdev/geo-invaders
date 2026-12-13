@@ -1,14 +1,14 @@
 {
     "name": "geo-invaders",
-    "version": "0.5.3",
+    "version": "0.5.4",
     "private": true,
     "type": "module",
     "scripts": {
-        "predev": "NODE_ENV=development npx tsx scripts/generate-version.ts",
+        "predev": "NODE_ENV=development npx tsx scripts/generate-version.ts && npx tsx scripts/copy-maplibre-worker.ts",
         "dev": "next dev --turbopack",
-        "prebuild": "NODE_ENV=production npx tsx scripts/generate-version.ts",
+        "prebuild": "NODE_ENV=production npx tsx scripts/generate-version.ts && npx tsx scripts/copy-maplibre-worker.ts",
         "build": "next build",
-        "prebuild:local": "npx tsx scripts/generate-version.ts",
+        "prebuild:local": "npx tsx scripts/generate-version.ts && npx tsx scripts/copy-maplibre-worker.ts",
         "build:local": "next build",
         "start": "npx serve@latest out -s",
         "lint": "eslint .",
