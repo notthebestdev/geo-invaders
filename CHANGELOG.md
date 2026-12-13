@@ -1,5 +1,13 @@
 # geo-invaders
 
+## 0.5.3
+
+### Patch Changes
+
+- [`5327a69`](https://github.com/notthebestdev/geo-invaders/commit/5327a6968708814e90b854ff73a556732981a52c) Thanks [@notthebestdev](https://github.com/notthebestdev)! - Fix the dependency conflict that blocked `npm install`, and serve the site from
+  the root of the custom domain `geo.justinn.dev` instead of the old
+  `/geo-invaders` GitHub Pages base path.
+
 ## 0.5.2
 
 ### Patch Changes
