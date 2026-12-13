@@ -89,14 +89,13 @@ jobs:
             - name: Install dependencies
               run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
 
-            - name: Generate version file
-              run: NODE_ENV=production npx tsx scripts/generate-version.ts
-
             - name: Build with Next.js
               env:
                   NEXT_PUBLIC_MAPTILER_KEY: ${{ secrets.MAPTILER_KEY }}
 
-              run: ${{ steps.detect-package-manager.outputs.runner }} next build
+              # Use the npm script so the prebuild steps run: they generate the
+              # version file and copy the MapLibre worker into public/.
+              run: ${{ steps.detect-package-manager.outputs.manager }} run build
             - name: Upload artifact
               uses: actions/upload-pages-artifact@v5
               with:
