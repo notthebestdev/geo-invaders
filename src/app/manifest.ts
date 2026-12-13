@@ -1,7 +1,5 @@
 import type { MetadataRoute } from "next";
 
-const basePath = process.env.NODE_ENV === "production" ? "/geo-invaders" : "";
-
 export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
@@ -10,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
         short_name: "GeoInvaders",
         description:
             "An interactive map for exploring Flash Invaders street art.",
-        start_url: `${basePath}/`,
-        scope: `${basePath}/`,
+        start_url: "/",
+        scope: "/",
         display: "standalone",
         orientation: "portrait",
         background_color: "#0b1220",
@@ -19,19 +17,19 @@ export default function manifest(): MetadataRoute.Manifest {
         lang: "en",
         icons: [
             {
-                src: `${basePath}/icon.png`,
+                src: "/icon.png",
                 sizes: "512x512",
                 type: "image/png",
                 purpose: "any",
             },
             {
-                src: `${basePath}/icon.png`,
+                src: "/icon.png",
                 sizes: "512x512",
                 type: "image/png",
                 purpose: "maskable",
             },
             {
-                src: `${basePath}/apple-touch-icon.png`,
+                src: "/apple-touch-icon.png",
                 sizes: "180x180",
                 type: "image/png",
             },

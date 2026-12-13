@@ -1,4 +1,4 @@
-const CACHE_VERSION = "v2";
+const CACHE_VERSION = "v3";
 const INVADERS_CACHE = `geo-invaders-invaders-${CACHE_VERSION}`;
 const IMAGE_CACHE = `geo-invaders-images-${CACHE_VERSION}`;
 const MAP_CACHE = `geo-invaders-map-${CACHE_VERSION}`;
