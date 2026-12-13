@@ -14,13 +14,12 @@ const geistMono = Geist_Mono({
     subsets: ["latin"],
 });
 
-const basePath = process.env.NODE_ENV === "production" ? "/geo-invaders" : "";
-
 export const metadata: Metadata = {
+    metadataBase: new URL("https://geo.justinn.dev"),
     applicationName: "Geo Invaders",
     title: "Geo Invaders",
     description: "An interactive map for the game Flash Invaders",
-    manifest: `${basePath}/manifest.webmanifest`,
+    manifest: "/manifest.webmanifest",
     appleWebApp: {
         capable: true,
         statusBarStyle: "default",
@@ -41,11 +40,11 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Geo Invaders",
         description: "An interactive map for the game Flash Invaders",
-        url: "https://notthebestdev.github.io/geo-invaders/",
+        url: "https://geo.justinn.dev/",
         siteName: "Geo Invaders",
         images: [
             {
-                url: "https://notthebestdev.github.io/geo-invaders/icon.png",
+                url: "https://geo.justinn.dev/icon.png",
                 width: 1200,
                 height: 630,
                 alt: "Geo Invaders Map",
@@ -58,7 +57,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Geo Invaders",
         description: "An interactive map for the game Flash Invaders",
-        images: ["https://notthebestdev.github.io/geo-invaders/icon.png"],
+        images: ["https://geo.justinn.dev/icon.png"],
     },
     robots: {
         index: true,
@@ -69,8 +68,8 @@ export const metadata: Metadata = {
         },
     },
     icons: {
-        icon: `${basePath}/icon.png`,
-        apple: `${basePath}/apple-touch-icon.png`,
+        icon: "/icon.png",
+        apple: "/apple-touch-icon.png",
     },
 };
 

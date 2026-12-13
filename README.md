@@ -158,7 +158,7 @@ Build for production deployment:
 npm run build
 ```
 
-This creates an optimized static export in the `out` directory with the `/geo-invaders` base path configured for GitHub Pages.
+This creates an optimized static export in the `out` directory. The site is served from the root of `https://geo.justinn.dev`, so no base path is used.
 
 ### Local Testing Build
 
@@ -169,10 +169,7 @@ npm run build:local
 npm run start
 ```
 
-The `build:local` script creates a build without the GitHub Pages base path, making it suitable for local testing at `http://localhost:3000`.
-
-> [!NOTE]
-> Don't use `npm run build` followed by `npm run start` for local testing, as the production build includes the `/geo-invaders` base path and won't work correctly on localhost.
+The `build:local` script creates a build without the production version stamp, making it suitable for local testing at `http://localhost:3000`.
 
 ### Deployment
 
