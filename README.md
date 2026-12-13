@@ -5,7 +5,6 @@
 
 <!-- Badges -->
 <div align="center">
-<picture><img src="https://badges.ws/badge/status-beta-yellow" alt="Badge indicating project is in beta." /></picture>
 <picture><img src="https://badges.ws/maintenance/yes/2026" alt="Maintenance badge indicating project is actively maintained through 2026." /></picture>
 <picture><img src="https://badges.ws/github/stars/notthebestdev/geo-invaders" alt="GitHub stars count badge for the geo-invaders repository." /></picture>
 <picture><img src="https://badges.ws/github/license/notthebestdev/geo-invaders" alt="License badge indicating project is licensed under MIT license." /></picture>
