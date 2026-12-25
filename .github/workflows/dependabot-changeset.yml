@@ -1,7 +1,7 @@
 name: Add changeset to Dependabot updates
 
 on:
-    pull_request_target:
+    pull_request:
         types: [opened, synchronize, labeled]
 
 jobs:
@@ -18,7 +18,7 @@ jobs:
               uses: mscharley/dependency-changesets-action@v1.2.5
               with:
                   token: ${{ secrets.GITHUB_TOKEN }}
-                  use-conventional-commits: true
+                  use-conventional-commits: false
                   commit-message: "chore(deps): changeset for dependency update"
                   author-name: github-actions[bot]
                   author-email: github-actions[bot]@users.noreply.github.com
