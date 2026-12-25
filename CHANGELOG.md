@@ -1,5 +1,57 @@
 # geo-invaders
 
+## 0.5.5
+
+### Patch Changes
+
+- [#504](https://github.com/notthebestdev/geo-invaders/pull/504) [`d8fb88b`](https://github.com/notthebestdev/geo-invaders/commit/d8fb88b7b95b3ae35d413082a779ebc5fb06e6e9) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump lucide-react from 1.84.0 to 1.94.0
+  
+  Bumps [lucide-react](https://github.com/lucide-icons/lucide/tree/HEAD/packages/lucide-react) from 1.84.0 to 1.94.0.
+  - [Release notes](https://github.com/lucide-icons/lucide/releases)
+  - [Commits](https://github.com/lucide-icons/lucide/commits/1.94.0/packages/lucide-react)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: lucide-react
+    dependency-version: 1.94.0
+    dependency-type: direct:production
+    update-type: version-update:semver-minor
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#505](https://github.com/notthebestdev/geo-invaders/pull/505) [`26eb871`](https://github.com/notthebestdev/geo-invaders/commit/26eb871ad92f0e7563ab3143e22c36b5650f8a04) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump next from 16.5.1 to 16.5.3
+  
+  Bumps [next](https://github.com/vercel/next.js) from 16.5.1 to 16.5.3.
+  - [Release notes](https://github.com/vercel/next.js/releases)
+  - [Commits](https://github.com/vercel/next.js/compare/v16.5.1...v16.5.3)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: next
+    dependency-version: 16.5.3
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#507](https://github.com/notthebestdev/geo-invaders/pull/507) [`8df3b42`](https://github.com/notthebestdev/geo-invaders/commit/8df3b42d5b16410ef5a4ab6d1ccfb5582526a51c) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump @radix-ui/react-slot from 1.5.3 to 1.5.4
+  
+  Bumps [@radix-ui/react-slot](https://github.com/radix-ui/primitives/tree/HEAD/packages/react/slot) from 1.5.3 to 1.5.4.
+  - [Changelog](https://github.com/radix-ui/primitives/blob/main/packages/react/slot/CHANGELOG.md)
+  - [Commits](https://github.com/radix-ui/primitives/commits/HEAD/packages/react/slot)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: "@radix-ui/react-slot"
+    dependency-version: 1.5.4
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
 ## 0.5.4
 
 ### Patch Changes
