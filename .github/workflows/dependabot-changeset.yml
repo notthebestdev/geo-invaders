@@ -3,36 +3,29 @@ name: Add changeset to Dependabot updates
 on:
     pull_request:
         types: [opened, synchronize, labeled]
-    workflow_dispatch:
 
 jobs:
     dependabot:
         name: Update Dependabot PR
-        if: "${{ github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'area: dependencies') || contains(github.event.pull_request.labels.*.name, 'area: dependecies') || contains(github.event.pull_request.labels.*.name, 'dependencies') }}"
+        if: "${{ contains(github.event.pull_request.labels.*.name, 'area: dependencies') || contains(github.event.pull_request.labels.*.name, 'area: dependecies') || contains(github.event.pull_request.labels.*.name, 'dependencies') }}"
         runs-on: ubuntu-latest
 
         permissions:
-            actions: write
-            contents: write
+            contents: read
 
         steps:
+            - name: Generate app token
+              id: app-token
+              uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v3.5.0
+              with:
+                  app-id: ${{ secrets.APP_ID }}
+                  private-key: ${{ secrets.APP_PRIVATE_KEY }}
+
             - name: Update PR
-              id: changesets
-              if: github.event_name == 'pull_request'
               uses: mscharley/dependency-changesets-action@874dac2372a085cb94f750e8bdf5b1173a838a75 # v1.2.5
               with:
-                  token: ${{ secrets.GITHUB_TOKEN }}
+                  token: ${{ steps.app-token.outputs.token }}
                   use-conventional-commits: false
                   commit-message: "chore(deps): changeset for dependency update"
                   author-name: github-actions[bot]
                   author-email: github-actions[bot]@users.noreply.github.com
-
-            # GITHUB_TOKEN pushes do not trigger workflows, so rerun CI on the new head.
-            - name: Re-run checks on changeset commit
-              if: steps.changesets.outputs.created-changeset == 'true'
-              env:
-                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-                  HEAD_REF: ${{ github.head_ref }}
-              run: |
-                  gh workflow run lint.yml --ref "$HEAD_REF"
-                  gh workflow run dependabot-changeset.yml --ref "$HEAD_REF"
