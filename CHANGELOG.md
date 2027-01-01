@@ -1,5 +1,170 @@
 # geo-invaders
 
+## 0.5.5
+
+### Patch Changes
+
+- [#504](https://github.com/notthebestdev/geo-invaders/pull/504) [`d8fb88b`](https://github.com/notthebestdev/geo-invaders/commit/d8fb88b7b95b3ae35d413082a779ebc5fb06e6e9) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump lucide-react from 1.84.0 to 1.94.0
+  
+  Bumps [lucide-react](https://github.com/lucide-icons/lucide/tree/HEAD/packages/lucide-react) from 1.84.0 to 1.94.0.
+  - [Release notes](https://github.com/lucide-icons/lucide/releases)
+  - [Commits](https://github.com/lucide-icons/lucide/commits/1.94.0/packages/lucide-react)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: lucide-react
+    dependency-version: 1.94.0
+    dependency-type: direct:production
+    update-type: version-update:semver-minor
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#505](https://github.com/notthebestdev/geo-invaders/pull/505) [`26eb871`](https://github.com/notthebestdev/geo-invaders/commit/26eb871ad92f0e7563ab3143e22c36b5650f8a04) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump next from 16.5.1 to 16.5.3
+  
+  Bumps [next](https://github.com/vercel/next.js) from 16.5.1 to 16.5.3.
+  - [Release notes](https://github.com/vercel/next.js/releases)
+  - [Commits](https://github.com/vercel/next.js/compare/v16.5.1...v16.5.3)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: next
+    dependency-version: 16.5.3
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#507](https://github.com/notthebestdev/geo-invaders/pull/507) [`8df3b42`](https://github.com/notthebestdev/geo-invaders/commit/8df3b42d5b16410ef5a4ab6d1ccfb5582526a51c) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump @radix-ui/react-slot from 1.5.3 to 1.5.4
+  
+  Bumps [@radix-ui/react-slot](https://github.com/radix-ui/primitives/tree/HEAD/packages/react/slot) from 1.5.3 to 1.5.4.
+  - [Changelog](https://github.com/radix-ui/primitives/blob/main/packages/react/slot/CHANGELOG.md)
+  - [Commits](https://github.com/radix-ui/primitives/commits/HEAD/packages/react/slot)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: "@radix-ui/react-slot"
+    dependency-version: 1.5.4
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#510](https://github.com/notthebestdev/geo-invaders/pull/510) [`72e1133`](https://github.com/notthebestdev/geo-invaders/commit/72e11331c53db8e83c4509623fb467ae725ed58b) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps-dev): bump baseline-browser-mapping from 2.11.42 to 2.11.46
+  
+  Bumps [baseline-browser-mapping](https://github.com/web-platform-dx/baseline-browser-mapping) from 2.11.42 to 2.11.46.
+  - [Release notes](https://github.com/web-platform-dx/baseline-browser-mapping/releases)
+  - [Commits](https://github.com/web-platform-dx/baseline-browser-mapping/compare/v2.11.42...v2.11.46)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: baseline-browser-mapping
+    dependency-version: 2.11.46
+    dependency-type: direct:development
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#512](https://github.com/notthebestdev/geo-invaders/pull/512) [`c734ca5`](https://github.com/notthebestdev/geo-invaders/commit/c734ca56bb401f8a9d1404bbbfa8e5f650c61b59) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump lucide-react from 1.94.0 to 1.96.0
+  
+  Bumps [lucide-react](https://github.com/lucide-icons/lucide/tree/HEAD/packages/lucide-react) from 1.94.0 to 1.96.0.
+  - [Release notes](https://github.com/lucide-icons/lucide/releases)
+  - [Commits](https://github.com/lucide-icons/lucide/commits/1.96.0/packages/lucide-react)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: lucide-react
+    dependency-version: 1.96.0
+    dependency-type: direct:production
+    update-type: version-update:semver-minor
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#513](https://github.com/notthebestdev/geo-invaders/pull/513) [`05ec324`](https://github.com/notthebestdev/geo-invaders/commit/05ec324090cb60592e409023780d4ba3848f59d2) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps-dev): bump prettier from 3.10.2 to 3.10.3
+  
+  Bumps [prettier](https://github.com/prettier/prettier) from 3.10.2 to 3.10.3.
+  - [Release notes](https://github.com/prettier/prettier/releases)
+  - [Changelog](https://github.com/prettier/prettier/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/prettier/prettier/compare/3.10.2...3.10.3)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: prettier
+    dependency-version: 3.10.3
+    dependency-type: direct:development
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#514](https://github.com/notthebestdev/geo-invaders/pull/514) [`3b2c760`](https://github.com/notthebestdev/geo-invaders/commit/3b2c7607074e86b82fb0555c7651f1afe784dc0d) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump simple-icons from 16.41.0 to 16.42.0
+  
+  Bumps [simple-icons](https://github.com/simple-icons/simple-icons) from 16.41.0 to 16.42.0.
+  - [Release notes](https://github.com/simple-icons/simple-icons/releases)
+  - [Commits](https://github.com/simple-icons/simple-icons/compare/16.41.0...16.42.0)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: simple-icons
+    dependency-version: 16.42.0
+    dependency-type: direct:production
+    update-type: version-update:semver-minor
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#515](https://github.com/notthebestdev/geo-invaders/pull/515) [`a711321`](https://github.com/notthebestdev/geo-invaders/commit/a7113216b5a67bc1c79768889fbf0e420da39076) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps-dev): bump eslint-config-next from 16.4.6 to 16.5.3
+  
+  Bumps [eslint-config-next](https://github.com/vercel/next.js/tree/HEAD/packages/eslint-config-next) from 16.4.6 to 16.5.3.
+  - [Release notes](https://github.com/vercel/next.js/releases)
+  - [Commits](https://github.com/vercel/next.js/commits/v16.5.3/packages/eslint-config-next)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: eslint-config-next
+    dependency-version: 16.5.3
+    dependency-type: direct:development
+    update-type: version-update:semver-minor
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#516](https://github.com/notthebestdev/geo-invaders/pull/516) [`eea204d`](https://github.com/notthebestdev/geo-invaders/commit/eea204d2e93e10721d93d874aaf2b67fc0dc2e01) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps-dev): bump tw-animate-css from 1.4.0 to 1.5.0
+  
+  Bumps [tw-animate-css](https://github.com/Wombosvideo/tw-animate-css) from 1.4.0 to 1.5.0.
+  - [Release notes](https://github.com/Wombosvideo/tw-animate-css/releases)
+  - [Commits](https://github.com/Wombosvideo/tw-animate-css/compare/v1.4.0...v1.5.0)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: tw-animate-css
+    dependency-version: 1.5.0
+    dependency-type: direct:development
+    update-type: version-update:semver-minor
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
+- [#517](https://github.com/notthebestdev/geo-invaders/pull/517) [`52a48cf`](https://github.com/notthebestdev/geo-invaders/commit/52a48cf325f168817e7cf819c5e7d3914e5f3193) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump @radix-ui/react-switch from 1.4.4 to 1.4.8
+  
+  Bumps [@radix-ui/react-switch](https://github.com/radix-ui/primitives/tree/HEAD/packages/react/switch) from 1.4.4 to 1.4.8.
+  - [Changelog](https://github.com/radix-ui/primitives/blob/main/packages/react/switch/CHANGELOG.md)
+  - [Commits](https://github.com/radix-ui/primitives/commits/HEAD/packages/react/switch)
+  
+  ---
+  updated-dependencies:
+  - dependency-name: "@radix-ui/react-switch"
+    dependency-version: 1.4.8
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+  
+  Signed-off-by: dependabot[bot] <support@github.com>
+
 ## 0.5.4
 
 ### Patch Changes
